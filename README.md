@@ -11,6 +11,8 @@ Packages: pandas, numpy, statsmodels, matplotlib
 ### AI-assisted disclosure
 Claude and ChatGPT were used in plotting using matplotlib and establishing the parallel-trends assumption necessary for a DID analysis
 
+I still have much to learn, particularly in programming and econometric techniques (IV,RDD,2LS, etc). Nevertheless, this project has been an important learning experience, and I look forward to building on these foundations in the future
+
 ### Data
 The data used in this project came from data.gov.sg, courtesy of the 'Singapore Open Data License'. [Data](https://data.gov.sg/datasets?topics=housing&resultId=189&page=1)
 
